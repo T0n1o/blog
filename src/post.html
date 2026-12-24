@@ -1,0 +1,41 @@
+<main id="conteudo" class="post-pagina">
+  <div class="container">
+    <article class="post-artigo">
+      <header class="post-cabecalho">
+        <div class="post-cabecalho-texto">
+          <nav class="migalha" aria-label="Caminho">
+            <a href="{{raiz}}index.html" data-pt="blog" data-en="blog">blog</a>
+            <span aria-hidden="true">/</span>
+            <span class="migalha-cat" data-pt="{{categoria}}" data-en="{{categoria_en}}">{{categoria}}</span>
+          </nav>
+          <h1>{{titulo}}</h1>
+          <div class="post-dados">
+            <time datetime="{{data}}">{{data}}</time>
+            <span class="sep" aria-hidden="true">·</span>
+            <span>{{tempo}} min <span data-pt="de leitura" data-en="read">de leitura</span></span>
+          </div>
+          {{tags}}
+        </div>
+        {{capa}}
+      </header>
+      <div class="post-grade">
+        <div class="post-coluna">
+          {{indice_mobile}}
+          <div class="post-conteudo">{{conteudo}}</div>
+        </div>
+        {{indice_lateral}}
+      </div>
+      {{vizinhos}}
+      <p class="post-voltar"><a href="{{raiz}}index.html">← <span data-pt="todos os posts" data-en="all posts">todos os posts</span></a></p>
+    </article>
+  </div>
+</main>
+<aside class="leitura-barra" aria-hidden="true">
+  <div class="container leitura-interno">
+    <span class="leitura-caminho"><span class="lua">Ezio</span> <span class="sep">/</span> blog <span class="sep leitura-titulo-sep">/</span> <span class="leitura-titulo">{{titulo}}</span></span>
+    <span class="leitura-progresso">
+      <span class="barra-dots"><span class="barra-vazia">··········</span><span class="barra-preenchida" data-barra-preenchida>··········</span></span>
+      <span class="barra-pct" data-barra-pct>0%</span>
+    </span>
+  </div>
+</aside>

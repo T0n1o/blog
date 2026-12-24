@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="pt-BR" data-idioma="pt">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="dark">
+<meta name="theme-color" content="#050506">
+<meta name="description" content="{{descricao}}">
+<title>{{titulo_pagina}}</title>
+<link rel="icon" href="{{raiz}}assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="{{raiz}}assets/style.css">
+</head>
+<body id="topo" class="{{classe_body}}">
+<header class="topo">
+  <div class="container topo-interno">
+    <a class="marca" href="{{raiz}}index.html" aria-label="Ezio, início">
+      <span class="marca-seta" aria-hidden="true">&gt;</span><span class="marca-nome">Ezio</span>
+    </a>
+    <div class="topo-direita">
+      <nav class="menu" aria-label="Principal">
+        <a class="ativo" href="{{link_artigos}}" data-pt="[ artigos ]" data-en="[ posts ]">[ artigos ]</a>
+      </nav>
+      <span class="idioma" role="group" aria-label="Idioma">
+        <button type="button" class="idioma-btn ativo" data-idioma="pt" aria-pressed="true" aria-label="Português">pt</button><span class="idioma-sep" aria-hidden="true">|</span><button type="button" class="idioma-btn" data-idioma="en" aria-pressed="false" aria-label="English">en</button>
+      </span>
+    </div>
+  </div>
+</header>
+{{conteudo}}
+<footer class="rodape">
+  <nav class="container rodape-links" aria-label="Links">
+    <a href="https://t0n1o.github.io/portfolio/" target="_blank" rel="noopener noreferrer">portfolio <span class="seta" aria-hidden="true">↗</span></a>
+    <a href="https://github.com/T0n1o" target="_blank" rel="noopener noreferrer">GitHub <span class="seta" aria-hidden="true">↗</span></a>
+    <a href="https://www.linkedin.com/in/antonio-filho-76261242a" target="_blank" rel="noopener noreferrer">LinkedIn <span class="seta" aria-hidden="true">↗</span></a>
+  </nav>
+  <div class="container rodape-base">© 2026 Ezio</div>
+</footer>
+{{scripts}}
+</body>
+</html>

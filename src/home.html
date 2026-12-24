@@ -1,0 +1,30 @@
+<section class="faixa-cidade" aria-labelledby="titulo-site">
+  <canvas id="cidade" role="img" aria-label="Cidade à noite sob chuva">Cidade à noite sob chuva.</canvas>
+  <canvas id="sinal" aria-hidden="true"></canvas>
+  <div class="titulo container">
+    <p class="prompt"><span class="lua">ezio@cybersec</span>:<span class="caminho">~</span>$ ls -lt ./blog</p>
+    <h1 id="titulo-site">blog<span class="cursor-blog" aria-hidden="true"></span></h1>
+    <p class="subtitulo" data-pt="Meus projetos e artigos" data-en="My projects and articles">Meus projetos e artigos</p>
+  </div>
+</section>
+<main id="artigos">
+  <div class="container">
+    <form class="busca" role="search" id="form-busca">
+      <label class="busca-prompt" for="busca"><span class="lua">ezio@cybersec</span>:<span class="caminho">~/artigos</span>$ grep -ri</label>
+      <div class="busca-linha">
+        <input id="busca" name="q" type="search" placeholder="buscar artigos..." aria-label="Pesquisar artigos" autocomplete="off" spellcheck="false">
+        <kbd aria-hidden="true">/</kbd>
+      </div>
+    </form>
+    <div class="artigos-topo">
+      <div class="filtros" role="group" aria-label="Filtrar artigos por categoria">
+        {{filtros}}
+      </div>
+      <span class="contagem" id="contagem" aria-live="polite">{{total_posts}}</span>
+    </div>
+    <ul class="posts" id="lista-posts">
+      {{posts}}
+    </ul>
+    <p class="vazio" id="vazio" hidden><span class="lua">ezio@cybersec</span>:<span class="caminho">~/artigos</span>$ <span class="erro" data-pt="nenhum artigo encontrado." data-en="no articles found.">nenhum artigo encontrado.</span></p>
+  </div>
+</main>
